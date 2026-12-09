@@ -36,3 +36,7 @@ In Step 4, accuracy and parse success are calculated locally from the saved extr
 The comparison table's extraction cost covers extraction calls and excludes separate LLM judge calls.
 
 To generate fresh extraction results, remove or rename `learner/mp1_results.json` before running the extraction cell. To obtain fresh judge scores, remove or rename `learner/mp1_scored_results.json` before running the scoring cell. Fresh runs make new API calls and may incur additional cost.
+
+## GitHub repository
+
+[week5-prompt-strategy-comparison](https://github.com/dvinothkumar86-create/week5-prompt-strategy-comparison)
